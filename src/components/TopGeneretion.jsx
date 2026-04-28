@@ -1,4 +1,5 @@
 import Image from "next/image";
+import PhotoCard from "./PhotoCard";
 
 const TopGenaretion = async () => {
   const res = await fetch(
@@ -30,37 +31,7 @@ const TopGenaretion = async () => {
       {/* Grid */}
       <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6">
         {topItems.map((item) => (
-          <div
-            key={item.id}
-            className="group rounded-2xl overflow-hidden border border-gray-200 bg-white shadow-sm hover:shadow-lg transition"
-          >
-            {/* Image */}
-            <div className="relative w-full h-56 overflow-hidden">
-              <Image
-                src={item.imageUrl}
-                alt={item.title}
-                fill
-                className="object-cover group-hover:scale-105 transition duration-300"
-              />
-            </div>
-
-            {/* Content */}
-            <div className="p-4 space-y-2">
-              <h3 className="font-semibold text-gray-900 line-clamp-1">
-                {item.title}
-              </h3>
-
-              <p className="text-sm text-gray-500 line-clamp-2">
-                {item.prompt}
-              </p>
-
-              {/* Meta */}
-              <div className="flex items-center justify-between text-xs text-gray-400 pt-2">
-                <span>❤️ {item.likes}</span>
-                <span>⬇️ {item.downloads}</span>
-              </div>
-            </div>
-          </div>
+         <PhotoCard key={item.id} item ={item}/>
         ))}
       </div>
     </section>
