@@ -1,10 +1,13 @@
 import Banner from "@/components/Banner";
-import Image from "next/image";
+import TopGenaretion from "@/components/TopGeneretion";
+// import TopGenaretion from "@/components/TopGeneretion";
+
 
 export default function Home() {
   return (
     <>
     <Banner/>
+   <TopGenaretion/>
     </>
   );
 }

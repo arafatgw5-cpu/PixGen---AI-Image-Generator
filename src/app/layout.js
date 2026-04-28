@@ -24,3 +24,5 @@ export default function RootLayout({ children }) {
     </html>
   );
 }
+// 
+// https://pix-gen-ai-image-generator.vercel.app/category.json
